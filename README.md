@@ -35,7 +35,7 @@ This Discord bot helps users retrieve answers from various educational platforms
 4. Run the bot using `python bot.py`.
 
 ## Contributors
-- [Your Name](link_to_your_profile) - Bot Developer
+- https://t.me/cheggnx - Bot Developer
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
